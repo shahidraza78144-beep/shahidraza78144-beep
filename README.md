@@ -22,5 +22,5 @@ A complete, production-ready 6-page retail storefront and administrative managem
 
 I am available for part-time remote internships, frontend bug fixes, and custom e-commerce website setups (delivered within 48 hours).
 • Location: Ludhiana, Punjab, India
-• Portfolio Demo: mujaddidicollection.com
+• Portfolio Demo: [mujaddidicollection.com](https://shahidraza78144-beep.github.io/mujaddidicollection.com/)
 
